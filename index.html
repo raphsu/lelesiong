@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>橋頭咧咧相 2026 秋季｜攝影走讀工作坊</title>
+<meta name="description" content="給你 30 分鐘，你會怎麼探險一座城市？橋頭咧咧相 2026 秋季攝影走讀工作坊，八月到十二月五場，一支手機就夠。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@200;300;400;500;700;900&family=Noto+Serif+TC:wght@200;300;500&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --molasses:#231A12;      /* 糖蜜 底 */
+  --molasses-2:#2E2218;    /* 面 */
+  --molasses-3:#3B2C1F;    /* 浮 */
+  --cane:#E8C547;          /* 甘蔗黃 */
+  --sugar:#C9873A;         /* 蔗糖金 */
+  --brick:#B0533F;         /* 紅磚紅 */
+  --kinari:#F2EDE1;        /* 生成 字 */
+  --mute:#9C8A73;
+  --hair:rgba(242,237,225,.14);
+  --hair-2:rgba(242,237,225,.07);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition-duration:.01ms!important}
+}
+body{
+  background:var(--molasses);color:var(--kinari);
+  font-family:"Noto Sans TC",system-ui,sans-serif;font-weight:300;line-height:1.95;
+  -webkit-font-smoothing:antialiased;overflow-x:hidden;
+}
+/* 顆粒 */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opacity:.5;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)' opacity='.055'/%3E%3C/svg%3E");
+}
+.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
+h1,h2,h3{line-height:1.35;font-weight:900}
+.eyebrow{font-family:"Roboto Mono",monospace;font-size:10px;font-weight:400;letter-spacing:.3em;color:var(--sugar);text-transform:uppercase}
+
+/* ───── topbar ───── */
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:22px 0;position:relative;z-index:5}
+.topbar .mark{font-size:14px;font-weight:700;letter-spacing:.42em}
+.topbar .rom{font-family:"Roboto Mono",monospace;font-size:9.5px;color:var(--mute);letter-spacing:.16em}
+
+/* ───── hero ───── */
+.hero{position:relative;min-height:86vh;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:20px 0 60px}
+.hero-glow{position:absolute;left:-14%;top:6%;width:62%;aspect-ratio:1;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,197,71,.16),transparent 66%);filter:blur(30px);pointer-events:none}
+.eyes{width:100%;max-width:520px;position:relative;z-index:2;overflow:visible}
+.eyes-cap{margin-top:22px;font-family:"Roboto Mono",monospace;font-size:10px;letter-spacing:.26em;color:var(--mute);position:relative;z-index:2}
+.hero-right{display:flex;justify-content:flex-end;gap:34px;align-items:flex-start;position:relative;z-index:3}
+.vtitle{
+  writing-mode:vertical-rl;font-size:clamp(38px,6.4vw,74px);font-weight:900;
+  letter-spacing:.14em;line-height:1.18;
+}
+.vtitle .hl{color:var(--cane)}
+.vmeta{writing-mode:vertical-rl;font-family:"Roboto Mono",monospace;font-size:10.5px;
+  letter-spacing:.3em;color:var(--mute);padding-right:16px;border-right:1px solid var(--hair);align-self:stretch}
+.hero-foot{grid-column:1/-1;display:flex;justify-content:space-between;align-items:flex-end;gap:30px;flex-wrap:wrap;margin-top:20px}
+.hero-gloss{font-family:"Roboto Mono",monospace;font-size:11px;color:var(--mute);letter-spacing:.08em}
+.hero-lede{font-size:15.5px;max-width:27em;color:rgba(242,237,225,.78)}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+
+.btn{
+  display:inline-block;background:var(--cane);color:var(--molasses);
+  padding:15px 34px;font-size:13.5px;font-weight:700;letter-spacing:.18em;
+  text-decoration:none;border:1px solid var(--cane);cursor:pointer;font-family:inherit;
+  transition:background .25s,color .25s,border-color .25s,transform .25s;
+}
+.btn:hover{background:var(--brick);border-color:var(--brick);color:var(--kinari);transform:translateY(-2px)}
+.btn-ghost{background:none;color:var(--kinari);border-color:var(--hair);font-weight:400}
+.btn-ghost:hover{background:none;border-color:var(--cane);color:var(--cane);transform:translateY(-2px)}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--cane);outline-offset:4px}
+
+/* ───── 跑馬燈 ───── */
+.ticker{border-top:1px solid var(--hair);border-bottom:1px solid var(--hair);overflow:hidden;padding:14px 0;background:var(--molasses-2)}
+.ticker-in{display:flex;gap:0;white-space:nowrap;animation:slide 34s linear infinite;width:max-content}
+.ticker:hover .ticker-in{animation-play-state:paused}
+.ticker span{font-family:"Roboto Mono",monospace;font-size:12px;letter-spacing:.24em;color:var(--mute);padding:0 26px}
+.ticker span b{color:var(--cane);font-weight:400}
+@keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ───── section ───── */
+section{padding:104px 0;position:relative}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  border-bottom:1px solid var(--hair);padding-bottom:20px;margin-bottom:38px}
+.sec-head h2{font-size:clamp(24px,3.6vw,38px);letter-spacing:.14em}
+.sec-idx{font-family:"Roboto Mono",monospace;font-size:44px;font-weight:300;color:var(--molasses-3);line-height:1}
+.sec-note{max-width:34em;color:rgba(242,237,225,.66);font-size:15px;margin-bottom:52px}
+
+/* ───── 三格 ───── */
+.triple{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tile{border:1px solid var(--hair);padding:34px 28px 30px;background:var(--molasses-2);transition:border-color .3s,transform .3s}
+.tile:hover{border-color:var(--sugar);transform:translateY(-4px)}
+.tile .num{font-family:"Roboto Mono",monospace;font-size:34px;font-weight:300;color:var(--cane);line-height:1}
+.tile h3{font-size:17px;letter-spacing:.14em;margin:18px 0 12px;font-weight:700}
+.tile p{font-size:14px;color:rgba(242,237,225,.68);line-height:2}
+
+/* ───── 抽卡 ───── */
+.draw{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+.deck{display:flex;gap:18px;justify-content:center;perspective:1100px}
+.card{width:148px;height:214px;position:relative;transform-style:preserve-3d;
+  transition:transform .6s cubic-bezier(.4,.1,.2,1),translate .3s;
+  border:none;background:none;padding:0;cursor:pointer;font-family:inherit}
+.card:hover{translate:0 -10px}
+.card.flipped{transform:rotateY(180deg)}
+.card.dealt{translate:0 -16px}
+.face{position:absolute;inset:0;backface-visibility:hidden;display:flex;flex-direction:column;
+  align-items:center;justify-content:center;border:1px solid var(--hair)}
+.face-back{background:linear-gradient(150deg,var(--molasses-3),var(--molasses));gap:16px;
+  border-color:var(--sugar);box-shadow:inset 0 0 0 4px rgba(35,26,18,.9),inset 0 0 0 5px rgba(201,135,58,.3)}
+.face-back .glyph{font-family:"Noto Serif TC",serif;font-size:36px;font-weight:200;letter-spacing:.1em;color:var(--cane)}
+.face-back .lbl{font-family:"Roboto Mono",monospace;font-size:8.5px;letter-spacing:.3em;color:var(--mute)}
+.face-front{background:var(--kinari);color:var(--molasses);transform:rotateY(180deg);gap:10px;padding:20px;border-color:var(--kinari)}
+.face-front .icon{width:34px;height:34px}
+.face-front .t{font-size:21px;font-weight:900;letter-spacing:.2em}
+.face-front .s{font-family:"Roboto Mono",monospace;font-size:8.5px;letter-spacing:.22em;color:#8B7A63}
+.draw-out{border:1px solid var(--hair);border-left:3px solid var(--cane);padding:34px 32px;min-height:216px;background:var(--molasses-2)}
+.draw-out .eyebrow{display:block;margin-bottom:14px}
+.draw-out h3{font-size:22px;letter-spacing:.16em;margin-bottom:14px}
+.draw-out p{font-size:14.5px;color:rgba(242,237,225,.72)}
+.draw-out .task{margin-top:20px;padding-top:20px;border-top:1px dashed var(--hair);font-size:14px}
+.draw-out .task b{color:var(--cane);letter-spacing:.14em;font-weight:500}
+.draw-hint{color:var(--mute);font-size:14px}
+
+/* ───── 場次 ───── */
+.ses{border-top:1px solid var(--hair);position:relative;overflow:hidden}
+.ses:last-child{border-bottom:1px solid var(--hair)}
+.ses-btn{width:100%;background:none;border:none;font-family:inherit;text-align:left;cursor:pointer;
+  display:grid;grid-template-columns:78px 1fr auto;gap:24px;align-items:center;
+  padding:28px 10px;color:var(--kinari);position:relative;z-index:2;transition:padding-left .3s}
+.ses-btn:hover{padding-left:22px}
+.ses::after{content:"";position:absolute;inset:0;background:var(--molasses-2);
+  transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.4,0,.2,1);z-index:1}
+.ses:hover::after{transform:scaleX(1)}
+.ses-no{font-family:"Roboto Mono",monospace;font-size:34px;font-weight:300;color:var(--molasses-3);transition:color .3s}
+.ses:hover .ses-no,.ses.open .ses-no{color:var(--cane)}
+.ses-t{font-size:22px;font-weight:900;letter-spacing:.24em;display:block}
+.ses-d{font-family:"Roboto Mono",monospace;font-size:11.5px;color:var(--mute);letter-spacing:.05em;display:block;margin-top:4px}
+.ses-plus{font-size:19px;color:var(--mute);font-weight:200;transition:transform .35s,color .3s}
+.ses.open .ses-plus{transform:rotate(45deg);color:var(--cane)}
+.ses-body{max-height:0;overflow:hidden;transition:max-height .45s ease;position:relative;z-index:2}
+.ses.open .ses-body{max-height:580px}
+.ses-inner{padding:0 10px 30px 112px;display:grid;grid-template-columns:1fr 1fr;gap:0 32px}
+.ses-inner dt{font-family:"Roboto Mono",monospace;font-size:9.5px;letter-spacing:.24em;color:var(--sugar);margin-bottom:8px}
+.ses-inner dd{font-size:14.5px;color:rgba(242,237,225,.72);margin-bottom:22px}
+.ses-why{grid-column:1/-1;border-left:2px solid var(--brick);padding:2px 0 2px 18px;font-size:13.5px;color:rgba(242,237,225,.62);margin-bottom:22px}
+.exif{display:flex;align-items:center;gap:10px;background:var(--kinari);color:var(--molasses);
+  padding:8px 14px;font-family:"Roboto Mono",monospace;font-size:9.5px;white-space:nowrap;overflow:hidden}
+.exif .dot{width:11px;height:11px;border-radius:50%;background:var(--brick);flex:none}
+.exif .meta{color:#8B7A63;font-size:8.5px;line-height:1.4}
+.exif .focal{font-size:13px;margin-left:auto;letter-spacing:0}
+.exif .by{font-size:8.5px;color:#8B7A63;text-align:right;flex:none;line-height:1.4}
+.ses-exif{margin:0 10px 26px 112px}
+
+/* ───── 集章 ───── */
+.stamp-wrap{display:grid;grid-template-columns:1fr 330px;gap:54px;align-items:start}
+.stamp-row{display:flex;gap:16px;flex-wrap:wrap}
+.stamp{width:98px;height:98px;border:1px dashed var(--hair);background:none;cursor:pointer;
+  font-family:inherit;color:var(--mute);display:flex;flex-direction:column;align-items:center;
+  justify-content:center;gap:5px;transition:all .3s;border-radius:50%}
+.stamp:hover{border-color:var(--cane);color:var(--cane)}
+.stamp .s-no{font-family:"Roboto Mono",monospace;font-size:10px;letter-spacing:.16em}
+.stamp .s-t{font-size:13.5px;font-weight:700;letter-spacing:.1em}
+.stamp.on{background:var(--brick);border:2px solid var(--brick);color:var(--kinari);transform:rotate(-7deg) scale(1.04)}
+.rewards{border:1px solid var(--hair);padding:28px;background:var(--molasses-2)}
+.reward{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--hair-2);opacity:.3;transition:opacity .4s}
+.reward:last-child{border-bottom:none}
+.reward.on{opacity:1}
+.reward .chk{font-family:"Roboto Mono",monospace;font-size:11px;color:var(--cane);padding-top:4px}
+.reward h4{font-size:14.5px;font-weight:700;letter-spacing:.1em}
+.reward p{font-size:13px;color:rgba(242,237,225,.6);line-height:1.9}
+.stamp-count{font-family:"Roboto Mono",monospace;font-size:11.5px;color:var(--cane);margin-top:26px;letter-spacing:.16em}
+
+/* ───── 暖身填空（亮區） ───── */
+.light{background:var(--kinari);color:var(--molasses)}
+.light .sec-head{border-bottom-color:rgba(35,26,18,.14)}
+.light .sec-idx{color:rgba(35,26,18,.1)}
+.light .eyebrow{color:var(--brick)}
+.light .sec-note{color:rgba(35,26,18,.66)}
+.gen{display:grid;grid-template-columns:1fr 400px;gap:54px;align-items:start}
+.gen-form label{display:block;font-family:"Roboto Mono",monospace;font-size:9.5px;letter-spacing:.24em;color:#8B7A63;margin-bottom:12px}
+.gen-form input{width:100%;background:none;border:none;border-bottom:2px solid var(--molasses);
+  font-family:"Noto Serif TC",serif;font-size:18px;color:var(--molasses);padding:8px 2px;font-weight:300}
+.gen-form input::placeholder{font-family:"Noto Sans TC",sans-serif;color:#A79680;font-size:15px}
+.gen-form .pair{margin-bottom:36px}
+.gen-note{font-size:13.5px;color:rgba(35,26,18,.6);max-width:26em}
+.gen-card{border:1px solid rgba(35,26,18,.16);background:#fff}
+.gen-photo{aspect-ratio:4/5;background:#E7E0D0;display:flex;align-items:center;justify-content:center;
+  padding:36px;position:relative;overflow:hidden}
+.gen-photo::after{content:"";position:absolute;inset:0;
+  background:repeating-linear-gradient(45deg,transparent 0 15px,rgba(176,83,63,.07) 15px 30px)}
+.gen-quote{font-family:"Noto Serif TC",serif;font-size:20px;font-weight:300;line-height:2.15;
+  letter-spacing:.08em;text-align:center;z-index:1;color:var(--molasses)}
+.gen-quote .fill{border-bottom:2px solid var(--cane);padding:0 7px}
+
+/* ───── 報名 ───── */
+.signup{display:grid;grid-template-columns:1fr 1fr;gap:54px}
+.info dt{font-family:"Roboto Mono",monospace;font-size:9.5px;letter-spacing:.24em;color:var(--sugar);padding-top:18px}
+.info dd{font-size:15px;padding-bottom:18px;border-bottom:1px solid var(--hair-2);color:rgba(242,237,225,.78)}
+.faq details{border-bottom:1px solid var(--hair-2);padding:18px 0}
+.faq summary{cursor:pointer;font-size:15.5px;font-weight:500;letter-spacing:.08em;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"＋　";color:var(--cane);font-family:"Roboto Mono",monospace;font-size:12px}
+.faq details[open] summary::before{content:"－　"}
+.faq details[open] summary{color:var(--cane)}
+.faq p{font-size:14px;color:rgba(242,237,225,.68);padding:12px 0 0 26px}
+
+footer{border-top:1px solid var(--hair);padding:70px 0 80px;text-align:center}
+footer .fmark{font-size:20px;font-weight:900;letter-spacing:.55em;color:var(--cane)}
+footer .from{font-family:"Roboto Mono",monospace;font-size:9.5px;color:var(--mute);letter-spacing:.2em;margin-top:14px}
+footer .fnote{font-size:12px;color:var(--mute);margin-top:28px;letter-spacing:.05em}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+@media(max-width:900px){
+  .wrap{padding:0 22px}
+  .hero{grid-template-columns:1fr;min-height:auto;padding:36px 0 44px;gap:34px}
+  .hero-right{justify-content:flex-start}
+  .vtitle{writing-mode:horizontal-tb;font-size:clamp(34px,10vw,52px);letter-spacing:.1em}
+  .vmeta{writing-mode:horizontal-tb;border-right:none;border-left:2px solid var(--cane);
+    padding:0 0 0 12px;font-size:10px;letter-spacing:.24em}
+  .hero-right{flex-direction:column-reverse;gap:20px}
+  .eyes{max-width:270px}
+  .draw,.stamp-wrap,.gen,.signup{grid-template-columns:1fr;gap:38px}
+  .triple{grid-template-columns:1fr}
+  .ses-inner{grid-template-columns:1fr;padding-left:10px}
+  .ses-exif{margin-left:10px}
+  .ses-btn{grid-template-columns:46px 1fr auto;gap:16px;padding:22px 4px}
+  .ses-no{font-size:24px}
+  .ses-t{font-size:18px}
+  section{padding:64px 0}
+  .exif .by{display:none}
+  .sec-idx{font-size:30px}
+}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <div class="topbar">
+    <span class="mark">橋頭咧咧相</span>
+    <span class="rom">Kio-thâu lē-lē-siòng</span>
+  </div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-glow"></div>
+    <div>
+      <svg class="eyes" id="eyes" viewBox="0 0 320 200" aria-label="兩隻正在看的眼睛">
+        <ellipse cx="98" cy="100" rx="56" ry="72" fill="#F2EDE1"/>
+        <ellipse cx="222" cy="100" rx="56" ry="72" fill="#F2EDE1"/>
+        <g id="pg1"><circle cx="98" cy="100" r="30" fill="#E8C547"/><circle cx="98" cy="100" r="17" fill="#231A12"/><circle cx="90" cy="90" r="6" fill="#F2EDE1" opacity=".9"/></g>
+        <g id="pg2"><circle cx="222" cy="100" r="30" fill="#E8C547"/><circle cx="222" cy="100" r="17" fill="#231A12"/><circle cx="214" cy="90" r="6" fill="#F2EDE1" opacity=".9"/></g>
+      </svg>
+      <div class="eyes-cap">咧咧相　／　東看西看，看橋頭</div>
+    </div>
+
+    <div class="hero-right">
+      <div class="vmeta">攝影走讀工作坊　2026 AUTUMN</div>
+      <h1 class="vtitle">行慢淡薄仔，<br><span class="hl">才看會著。</span></h1>
+    </div>
+
+    <div class="hero-foot">
+      <div>
+        <p class="hero-gloss">kiânn bān tām-po̍h-á, tsiah khuànn ē tio̍h　—　走慢一點，才看得見</p>
+        <p class="hero-lede" style="margin-top:14px">給你 30 分鐘，你會怎麼探險一座城市？我們不給景點清單，給你一張任務卡。八月到十二月，五場，一支手機就夠。</p>
+      </div>
+      <div class="hero-cta">
+        <a class="btn" href="#signup">看場次與報名</a>
+        <a class="btn btn-ghost" href="#draw">先抽一張任務卡</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TICKER -->
+<div class="ticker"><div class="ticker-in" id="ticker"></div></div>
+
+<!-- WHAT -->
+<section id="what"><div class="wrap">
+  <div class="sec-head reveal">
+    <div><span class="eyebrow">What we do</span><h2>三個小時，練習停下來</h2></div>
+    <span class="sec-idx">01</span>
+  </div>
+  <p class="sec-note reveal">大部分人會先打開地圖，找評價最高的那幾個點，照著走完。這裡剛好相反。</p>
+  <div class="triple">
+    <div class="tile reveal"><span class="num">01</span>
+      <h3>暖身：找一樣東西</h3>
+      <p>三分鐘，到集合點附近找一個最吸引你的細節。可能是水塔的紅、地上的裂縫、一張貼紙、咖啡店飄出來的味道。回來說一句：「我注意到這個，因為＿＿。」</p></div>
+    <div class="tile reveal"><span class="num">02</span>
+      <h3>任務卡：換一種感官</h3>
+      <p>抽到聲音，這三小時就用耳朵走路。抽到味道，就讓鼻子帶路，聞到什麼跟過去什麼。限制不是為了刁難，是為了讓你少看一點、多感覺一點。</p></div>
+    <div class="tile reveal"><span class="num">03</span>
+      <h3>動態明信片</h3>
+      <p>回家後三天內，剪一支十秒的短片。不用會剪片，手機內建的就夠。重點不是講完一個故事，是留住一個氣氛。年底把所有人的片子放在一起，辦一場放映。</p></div>
+  </div>
+</div></section>
+
+<!-- DRAW -->
+<section id="draw"><div class="wrap">
+  <div class="sec-head reveal">
+    <div><span class="eyebrow">Draw a card</span><h2>抽一張任務卡</h2></div>
+    <span class="sec-idx">02</span>
+  </div>
+  <p class="sec-note reveal">當天會現場抽。現在先抽一張，看看你會被派去做什麼。</p>
+  <div class="draw">
+    <div class="deck" id="deck">
+      <button class="card" aria-label="抽第一張任務卡">
+        <div class="face face-back"><span class="glyph">相</span><span class="lbl">TASK CARD</span></div>
+        <div class="face face-front"></div></button>
+      <button class="card" aria-label="抽第二張任務卡">
+        <div class="face face-back"><span class="glyph">咧</span><span class="lbl">TASK CARD</span></div>
+        <div class="face face-front"></div></button>
+      <button class="card" aria-label="抽第三張任務卡">
+        <div class="face face-back"><span class="glyph">看</span><span class="lbl">TASK CARD</span></div>
+        <div class="face face-front"></div></button>
+    </div>
+    <div class="draw-out" id="drawOut">
+      <span class="eyebrow">你的主題</span>
+      <p class="draw-hint">點左邊任何一張卡片。</p>
+    </div>
+  </div>
+</div></section>
+
+<!-- SESSIONS -->
+<section id="sessions"><div class="wrap">
+  <div class="sec-head reveal">
+    <div><span class="eyebrow">5 sessions</span><h2>秋季五場</h2></div>
+    <span class="sec-idx">03</span>
+  </div>
+  <p class="sec-note reveal">每場一個感官主題，一條路線。點開看細節——包含我們為什麼把時間排在那個時候。</p>
+  <div id="sessions"></div>
+</div></section>
+
+<!-- STAMPS -->
+<section id="stamps"><div class="wrap">
+  <div class="sec-head reveal">
+    <div><span class="eyebrow">Stamp card</span><h2>集章</h2></div>
+    <span class="sec-idx">04</span>
+  </div>
+  <p class="sec-note reveal">每場報到給一張任務卡。點點看你想去哪幾場。</p>
+  <div class="stamp-wrap">
+    <div>
+      <div class="stamp-row" id="stampRow"></div>
+      <p class="stamp-count" id="stampCount">已選 0 場</p>
+    </div>
+    <div class="rewards">
+      <div class="reward" data-need="3"><span class="chk">03</span>
+        <div><h4>成果展免費入場</h4><p>作品收進年終小誌《咧咧相》創刊號。</p></div></div>
+      <div class="reward" data-need="5"><span class="chk">05</span>
+        <div><h4>小誌實體本一冊</h4><p>再加上 2027 春季場的優先報名。</p></div></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- GENERATOR -->
+<section id="notice" class="light"><div class="wrap">
+  <div class="sec-head reveal">
+    <div><span class="eyebrow">Warm-up</span><h2>先玩一次暖身遊戲</h2></div>
+    <span class="sec-idx">05</span>
+  </div>
+  <p class="sec-note reveal">現在，抬頭看你周圍。找一個你剛剛才注意到的東西，把它填進去。</p>
+  <div class="gen">
+    <div class="gen-form">
+      <div class="pair"><label for="inA">我注意到的是</label>
+        <input id="inA" maxlength="18" placeholder="鐵皮牆上那顆黃色的愛心"></div>
+      <div class="pair"><label for="inB">因為</label>
+        <input id="inB" maxlength="18" placeholder="它畫在「請勿停車」旁邊"></div>
+      <p class="gen-note">寫完可以直接截圖。這就是每一場的第一個練習，多數人會發現最難的不是找，是講出為什麼。</p>
+    </div>
+    <div class="gen-card">
+      <div class="gen-photo">
+        <p class="gen-quote">「我注意到<span class="fill" id="outA">＿＿＿＿</span>，<br>因為<span class="fill" id="outB">＿＿＿＿</span>。」</p>
+      </div>
+      <div class="exif"><span class="dot"></span>
+        <span class="meta">橋頭咧咧相<br>2026 秋季</span>
+        <span class="focal">35mm</span>
+        <span class="by">暖身觀察遊戲<br>Photo by You</span></div>
+    </div>
+  </div>
+</div></section>
+
+<!-- SIGNUP -->
+<section id="signup"><div class="wrap">
+  <div class="sec-head reveal">
+    <div><span class="eyebrow">Join</span><h2>報名</h2></div>
+    <span class="sec-idx">06</span>
+  </div>
+  <div class="signup">
+    <div>
+      <dl class="info">
+        <dt>集合地點</dt><dd>橋仔頭白屋・有田咖啡</dd>
+        <dt>名額</dt><dd>每場 15 人，滿 8 人成行</dd>
+        <dt>需要帶</dt><dd>手機、水、好走的鞋。有相機歡迎帶，不會有人比器材。</dd>
+        <dt>天氣</dt><dd>雨天照常，改走有遮蔽路線。颱風警報則延期。</dd>
+        <dt>報名 · 洽詢</dt><dd>＿＿＿＿＿＿</dd>
+      </dl>
+      <a class="btn" href="#" style="margin-top:32px">前往報名</a>
+    </div>
+    <div class="faq">
+      <details><summary>完全不會拍照可以來嗎？</summary><p>可以。這是觀察課，不是攝影技術課。當天不會教參數，會教你怎麼決定要拍什麼。</p></details>
+      <details><summary>一定要用相機嗎？</summary><p>不用。去年最多人喜歡的幾張都是手機拍的。</p></details>
+      <details><summary>我住橋頭，覺得這裡沒什麼好拍的。</summary><p>那你可能是最適合來的人。去年也有在地人抱著同樣的想法報名，最後交回來的照片是自己每天騎車經過的那面牆。</p></details>
+      <details><summary>可以只報一場嗎？</summary><p>可以。集章只是給想多來幾次的人一個理由，不報滿完全沒關係。</p></details>
+      <details><summary>動態明信片一定要交嗎？</summary><p>不強制，但交了才會進年底的放映和小誌。多數人交完會覺得那十秒比照片還有感覺。</p></details>
+      <details><summary>小孩可以參加嗎？</summary><p>國小以上、能自己走三小時的話沒問題，需家長陪同同行。</p></details>
+    </div>
+  </div>
+</div></section>
+
+<footer>
+  <div class="fmark">咧咧相</div>
+  <div class="from">KIO-THÂU LĒ-LĒ-SIÒNG</div>
+  <div class="fnote">隨手拍、邊走邊聊　·　2026 秋季五場　·　高雄橋頭</div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  /* 眼睛 */
+  var g1=document.getElementById("pg1"),g2=document.getElementById("pg2"),svg=document.getElementById("eyes");
+  var tx=0,ty=0,cx=0,cy=0;
+  window.addEventListener("mousemove",function(e){
+    var r=svg.getBoundingClientRect();
+    var mx=(e.clientX-(r.left+r.width/2))/(window.innerWidth/2);
+    var my=(e.clientY-(r.top+r.height/2))/(window.innerHeight/2);
+    tx=Math.max(-1,Math.min(1,mx))*20;
+    ty=Math.max(-1,Math.min(1,my))*24;
+  },{passive:true});
+  (function loop(){
+    cx+=(tx-cx)*.085; cy+=(ty-cy)*.085;
+    var t="translate("+cx.toFixed(2)+","+cy.toFixed(2)+")";
+    g1.setAttribute("transform",t); g2.setAttribute("transform",t);
+    requestAnimationFrame(loop);
+  })();
+  if(!reduce){
+    setInterval(function(){
+      [g1,g2].forEach(function(g){g.animate([{opacity:1},{opacity:0},{opacity:1}],{duration:150});});
+    },5400);
+  }
+
+  /* 資料 */
+  var CANE="#E8C547",BRICK="#B0533F",SUGAR="#C9873A";
+  var ICONS={
+    colour:'<svg class="icon" viewBox="0 0 40 40" fill="none"><path d="M20 4c8.8 0 16 6.6 16 14.7 0 4.6-3.4 7.3-7.4 7.3h-2.8c-2.2 0-3.9 1.7-3.9 3.8 0 1 .4 1.8 1 2.5.6.7 1 1.5 1 2.4 0 2-1.7 3.3-3.9 3.3C11.2 38 4 30.4 4 20.9 4 11.5 11.2 4 20 4Z" stroke="#231A12" stroke-width="1.7"/><circle cx="13" cy="14" r="2.6" fill="'+BRICK+'"/><circle cx="21" cy="11" r="2.6" fill="'+CANE+'"/><circle cx="28" cy="15" r="2.6" fill="'+SUGAR+'"/></svg>',
+    smell:'<svg class="icon" viewBox="0 0 40 40" fill="none"><path d="M20 5v9M13 8c0 3 2 4 2 7M27 8c0 3-2 4-2 7" stroke="'+SUGAR+'" stroke-width="1.7" stroke-linecap="round"/><path d="M11 22c0-5 4-6 9-6s9 1 9 6c0 4-3 6-5 6-1.6 0-2.6-.8-4-.8s-2.4.8-4 .8c-2 0-5-2-5-6Z" stroke="#231A12" stroke-width="1.7"/><path d="M15 32c1.4 1.6 3 2.4 5 2.4s3.6-.8 5-2.4" stroke="'+BRICK+'" stroke-width="1.7" stroke-linecap="round"/></svg>',
+    sound:'<svg class="icon" viewBox="0 0 40 40" fill="none"><rect x="5" y="17" width="3.4" height="6" rx="1.7" fill="'+SUGAR+'"/><rect x="12" y="10" width="3.4" height="20" rx="1.7" fill="'+CANE+'"/><rect x="19" y="4" width="3.4" height="32" rx="1.7" fill="'+BRICK+'"/><rect x="26" y="12" width="3.4" height="16" rx="1.7" fill="'+CANE+'"/><rect x="33" y="18" width="3.4" height="4" rx="1.7" fill="'+SUGAR+'"/></svg>'
+  };
+  var THEMES=[
+    {k:"colour",t:"顏色",s:"COLOUR",d:"專注觀察城市裡的色彩變化，從建築立面的暖色調到路邊植物的深淺綠意，記錄那些平常被忽略的顏色故事。",task:"找出三種「時間留下的顏色」——鏽、褪色的漆、被曬白的招牌。"},
+    {k:"smell",t:"味道",s:"SMELL",d:"用鼻子探索城市：咖啡店飄出的香氣、雨後泥土的氣息、路邊攤的食物香味，讓嗅覺成為你的城市導航。",task:"閉著眼睛聞十秒，往最有趣的那個方向走，不准看招牌。"},
+    {k:"sound",t:"聲音",s:"SOUND",d:"閉上眼睛聆聽城市的聲音層次：遠方的交通聲、近處的腳步聲、風吹過樹葉的沙沙聲，讓聽覺引導你的探索。",task:"收集三種只有這裡有的聲音，其中一種必須是人的聲音。"}
+  ];
+  var SES=[
+    {n:"01",t:"光．熱",date:"8/22（六）16:00–19:00",focal:"24mm",
+     route:"橋仔頭白屋 → 糖廠雨豆樹 → 五分車鐵道",
+     task:"顏色：追一道從金黃走到深藍的光",
+     why:"刻意排傍晚。橋頭八月下午三點在外面走三小時，人會先被曬垮，觀察力剩不到一半。四點出發剛好吃到日落，光影主題也才成立。"},
+    {n:"02",t:"聲．廟埕",date:"9/19（六）14:00–17:00",focal:"35mm",
+     route:"興糖福德祠 → 鳳橋宮 → 橋頭舊戲園",
+     task:"聲音：收集三種只有這裡有的聲音",
+     why:"九月中還在中元的尾巴，廟埕的活動最密集。誦經、擲筊、廟公掃地、遠方的火車，這是一年裡橋頭最有聲音的時候。"},
+    {n:"03",t:"色．老屋",date:"10/17（六）14:00–17:00",focal:"48mm",
+     route:"台糖宿舍群 → 老街 → 台糖展售館",
+     task:"顏色：找出三種「時間留下的顏色」",
+     why:"十月光線角度低、顏色乾淨，是拍老房子立面最好的月份。這場結束會在展售館坐下來，把當天的照片拼成一張此時此刻的老街地圖。"},
+    {n:"04",t:"味．市場",date:"11/14（六）09:00–12:00",focal:"120mm",
+     route:"橋頭第一公有市場 → 周邊早餐店",
+     task:"味道：用鼻子帶路，不看招牌",
+     why:"改成早上。市場十點過後攤子就在收了，去年下午去那一段其實已經錯過最熱鬧的時候。九點進場，剛好是叫賣聲最滿的時間。"},
+    {n:"05",t:"放映．小誌",date:"12/13（六）14:00–17:00",focal:"14mm",
+     route:"橋仔頭白屋・有田咖啡",
+     task:"不走路。看片、聊天、拿小誌。",
+     why:"全季所有人的動態明信片連播，中間穿插幾位上台講三十秒。集滿三場免費入場，也開放沒參加過走讀的人買票進來。"}
+  ];
+
+  /* 跑馬燈 */
+  var tHTML=SES.map(function(s){
+    return '<span><b>'+s.t+'</b>　'+s.date.split("（")[0]+'</span>';
+  }).join('<span>·</span>');
+  document.getElementById("ticker").innerHTML=tHTML+'<span>·</span>'+tHTML+'<span>·</span>';
+
+  /* 抽卡 */
+  var out=document.getElementById("drawOut");
+  document.querySelectorAll(".card").forEach(function(card){
+    card.addEventListener("click",function(){
+      document.querySelectorAll(".card").forEach(function(c){
+        c.classList.remove("flipped","dealt");
+        c.querySelector(".face-front").innerHTML="";
+      });
+      var th=THEMES[Math.floor(Math.random()*THEMES.length)];
+      card.querySelector(".face-front").innerHTML=ICONS[th.k]+'<span class="t">'+th.t+'</span><span class="s">'+th.s+'</span>';
+      card.classList.add("flipped","dealt");
+      out.innerHTML='<span class="eyebrow">你抽到 · '+th.s+'</span><h3>'+th.t+'主題</h3><p>'+th.d+
+        '</p><div class="task"><b>今日任務　</b>'+th.task+'</div>';
+    });
+  });
+
+  /* 場次 */
+  var wrap=document.getElementById("sessions");
+  SES.forEach(function(s){
+    var el=document.createElement("div");
+    el.className="ses reveal";
+    el.innerHTML=
+      '<button class="ses-btn" aria-expanded="false"><span class="ses-no">'+s.n+'</span>'+
+      '<span><span class="ses-t">'+s.t+'</span><span class="ses-d">'+s.date+'</span></span>'+
+      '<span class="ses-plus">＋</span></button>'+
+      '<div class="ses-body"><div class="ses-inner">'+
+      '<div><dt>路線</dt><dd>'+s.route+'</dd></div>'+
+      '<div><dt>任務卡</dt><dd>'+s.task+'</dd></div>'+
+      '<p class="ses-why">'+s.why+'</p></div>'+
+      '<div class="exif ses-exif"><span class="dot"></span>'+
+      '<span class="meta">橋頭咧咧相 '+s.n+'<br>'+s.date+'</span>'+
+      '<span class="focal">'+s.focal+'</span>'+
+      '<span class="by">'+s.t+'<br>Photo by Susun</span></div></div>';
+    var btn=el.querySelector(".ses-btn");
+    btn.addEventListener("click",function(){
+      var open=el.classList.toggle("open");
+      btn.setAttribute("aria-expanded",open?"true":"false");
+    });
+    wrap.appendChild(el);
+  });
+
+  /* 集章 */
+  var row=document.getElementById("stampRow"),cnt=document.getElementById("stampCount"),picked=0;
+  SES.forEach(function(s){
+    var b=document.createElement("button");
+    b.className="stamp";
+    b.setAttribute("aria-pressed","false");
+    b.innerHTML='<span class="s-no">'+s.n+'</span><span class="s-t">'+s.t+'</span>';
+    b.addEventListener("click",function(){
+      var on=b.classList.toggle("on");
+      b.setAttribute("aria-pressed",on?"true":"false");
+      picked+=on?1:-1;
+      cnt.textContent="已選 "+picked+" 場";
+      document.querySelectorAll(".reward").forEach(function(r){
+        r.classList.toggle("on",picked>=+r.dataset.need);
+      });
+    });
+    row.appendChild(b);
+  });
+
+  /* 填空 */
+  ["inA:outA","inB:outB"].forEach(function(p){
+    var a=p.split(":"),i=document.getElementById(a[0]),o=document.getElementById(a[1]);
+    i.addEventListener("input",function(){o.textContent=i.value.trim()||"＿＿＿＿";});
+  });
+
+  /* 浮現 */
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target);}});
+  },{threshold:.1});
+  document.querySelectorAll(".reveal").forEach(function(n){io.observe(n)});
+})();
+</script>
+</body>
+</html>
