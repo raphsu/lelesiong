@@ -5,6 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>橋頭咧咧相 2026 秋季｜攝影走讀工作坊</title>
 <meta name="description" content="給你 30 分鐘，你會怎麼探險一座城市？橋頭咧咧相 2026 秋季攝影走讀工作坊，八月到十二月五場，一支手機就夠。">
+<link rel="canonical" href="https://raphsu.github.io/lelesiong/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="橋頭咧咧相">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:url" content="https://raphsu.github.io/lelesiong/">
+<meta property="og:title" content="橋頭咧咧相 2026 秋季｜攝影走讀工作坊">
+<meta property="og:description" content="給你 30 分鐘，你會怎麼探險一座城市？我們不給景點清單，給你一張任務卡。八月到十二月五場，一支手機就夠。">
+<meta property="og:image" content="https://raphsu.github.io/lelesiong/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="一群參加者站在寫著 HAVE NICE DAY 的藍色鐵皮牆前合照">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="橋頭咧咧相 2026 秋季｜攝影走讀工作坊">
+<meta name="twitter:description" content="給你 30 分鐘，你會怎麼探險一座城市？八月到十二月五場，一支手機就夠。">
+<meta name="twitter:image" content="https://raphsu.github.io/lelesiong/og.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@200;300;400;500;700;900&family=Noto+Serif+TC:wght@200;300;500&family=Roboto+Mono:wght@300;400;500&display=swap" rel="stylesheet">
@@ -83,6 +98,18 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .ticker span{font-family:"Roboto Mono",monospace;font-size:12px;letter-spacing:.24em;color:var(--mute);padding:0 26px}
 .ticker span b{color:var(--cane);font-weight:400}
 @keyframes slide{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* ───── 照片橫幅 ───── */
+.band{position:relative;overflow:hidden;background:var(--molasses-2)}
+.band img{width:100%;display:block;filter:saturate(.94) contrast(1.03)}
+.band::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(to bottom,rgba(35,26,18,.42) 0%,transparent 26%,transparent 52%,rgba(35,26,18,.82) 100%)}
+.band-cap{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:0 32px 34px}
+.band-cap .inner{max-width:1120px;margin:0 auto;display:flex;justify-content:space-between;
+  align-items:flex-end;gap:24px;flex-wrap:wrap}
+.band-cap p{font-size:16px;font-weight:500;letter-spacing:.1em;max-width:22em;
+  text-shadow:0 2px 14px rgba(35,26,18,.7)}
+.band-cap .yr{font-family:"Roboto Mono",monospace;font-size:10.5px;letter-spacing:.26em;color:var(--cane)}
 
 /* ───── section ───── */
 section{padding:104px 0;position:relative}
@@ -282,6 +309,15 @@ footer .fnote{font-size:12px;color:var(--mute);margin-top:28px;letter-spacing:.0
 <!-- TICKER -->
 <div class="ticker"><div class="ticker-in" id="ticker"></div></div>
 
+<!-- BAND -->
+<div class="band">
+  <img src="photo.jpg" alt="一群參加者站在寫著 HAVE NICE DAY 的藍色鐵皮牆前合照" loading="lazy">
+  <div class="band-cap"><div class="inner">
+    <p>走完三個小時，最後停在這面牆前面。<br>沒有人事先知道會停在這裡。</p>
+    <span class="yr">2025 秋季場　·　橋頭</span>
+  </div></div>
+</div>
+
 <!-- WHAT -->
 <section id="what"><div class="wrap">
   <div class="sec-head reveal">
@@ -395,13 +431,14 @@ footer .fnote{font-size:12px;color:var(--mute);margin-top:28px;letter-spacing:.0
   <div class="signup">
     <div>
       <dl class="info">
-        <dt>集合地點</dt><dd>橋仔頭白屋・有田咖啡</dd>
-        <dt>名額</dt><dd>每場 15 人，滿 8 人成行</dd>
+        <dt>集合地點</dt><dd>橋仔頭白屋・有田咖啡<br><span style="font-size:13px;color:var(--mute)">高雄市橋頭區興糖路四巷一號</span></dd>
+        <dt>名額</dt><dd>每場 10 人，額滿為止</dd>
         <dt>需要帶</dt><dd>手機、水、好走的鞋。有相機歡迎帶，不會有人比器材。</dd>
         <dt>天氣</dt><dd>雨天照常，改走有遮蔽路線。颱風警報則延期。</dd>
-        <dt>報名 · 洽詢</dt><dd>＿＿＿＿＿＿</dd>
+        <dt>肖像權</dt><dd>參加者同意活動期間之影像，無條件授權主辦方作非營利推廣運用。</dd>
+        <dt>報名 · 洽詢</dt><dd><a href="https://forms.gle/HxqK5NzMS1vYa6Ny7" target="_blank" rel="noopener" style="color:var(--cane)">線上報名表單</a></dd>
       </dl>
-      <a class="btn" href="#" style="margin-top:32px">前往報名</a>
+      <a class="btn" href="https://forms.gle/HxqK5NzMS1vYa6Ny7" target="_blank" rel="noopener" style="margin-top:32px">前往報名</a>
     </div>
     <div class="faq">
       <details><summary>完全不會拍照可以來嗎？</summary><p>可以。這是觀察課，不是攝影技術課。當天不會教參數，會教你怎麼決定要拍什麼。</p></details>
@@ -418,6 +455,7 @@ footer .fnote{font-size:12px;color:var(--mute);margin-top:28px;letter-spacing:.0
   <div class="fmark">咧咧相</div>
   <div class="from">KIO-THÂU LĒ-LĒ-SIÒNG</div>
   <div class="fnote">隨手拍、邊走邊聊　·　2026 秋季五場　·　高雄橋頭</div>
+  <div class="fnote" style="margin-top:10px">主辦　蘇珊日常 <a href="https://www.instagram.com/susunfilm/" target="_blank" rel="noopener" style="color:var(--cane);text-decoration:none;border-bottom:1px solid rgba(232,197,71,.4)">susunfilm</a>　{ Raph Su + Sunsun彡 }</div>
 </footer>
 
 <script>
